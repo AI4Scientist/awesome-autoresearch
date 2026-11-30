@@ -113,6 +113,7 @@ Integrated workspaces, research operating systems, and agent-native interfaces f
 - [sciClaw](https://github.com/drpedapati/sciclaw) ![](https://img.shields.io/github/stars/drpedapati/sciclaw.svg?cacheSeconds=172800) - Paired-scientist agent (Go/PicoClaw runtime) with Telegram/Discord interface, PubMed integration, reproducible experiment logging, skill library, and multi-provider LLM support.
 - [ScienceClaw](https://github.com/beita6969/ScienceClaw) ![](https://img.shields.io/github/stars/beita6969/ScienceClaw.svg?cacheSeconds=172800) - Science-focused OpenClaw variant for structured scientific research workflows.
 - [Scientify](https://github.com/tsingyuai/scientify) ![](https://img.shields.io/github/stars/tsingyuai/scientify.svg?cacheSeconds=172800) - Continuous-metabolism research system that tracks papers, evolves hypotheses, runs validation experiments, and proactively pushes updates.
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) ![](https://img.shields.io/github/stars/HuggingMath/theorem-os.svg?cacheSeconds=172800) - Web workbench and Linux CLI for coordinating mathematical proof tasks across agents, replaying attempts, and checking candidates against the original Lean 4 statements.
 
 ### Experiment, Coding & Workflow Automation
 
