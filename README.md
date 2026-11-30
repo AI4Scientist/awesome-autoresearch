@@ -49,6 +49,7 @@ Tools focused on grounded question answering and literature synthesis over scien
 
 Tools for surfacing, recommending, and tracking new papers.
 
+- [AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker) ![](https://img.shields.io/github/stars/marcello-pichini/ai-science-tracker.svg?cacheSeconds=172800) - Daily-updated, source-checked catalog of scientific results enabled by AI, with a REST API and MCP server.
 - [daily-paper-reader](https://github.com/ziwenhahaha/daily-paper-reader) ![](https://img.shields.io/github/stars/ziwenhahaha/daily-paper-reader.svg?cacheSeconds=172800) - Daily arXiv/OpenReview paper recommendation and AI reading platform with GitHub Actions automation and GitHub Pages deployment.
 - [PaperVault](https://github.com/youngfish42/PaperVault) ![](https://img.shields.io/github/stars/youngfish42/PaperVault.svg?cacheSeconds=172800) - Auto-updating paper metadata database and web search platform covering top venues across major computer science fields.
 - [zotero-arxiv-daily](https://github.com/TideDra/zotero-arxiv-daily) ![](https://img.shields.io/github/stars/TideDra/zotero-arxiv-daily.svg?cacheSeconds=172800) - Daily arXiv recommender that matches new papers to your Zotero library and sends personalized recommendations.
