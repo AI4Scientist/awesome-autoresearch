@@ -225,6 +225,7 @@ Automated laboratory platforms and initiatives that integrate robotics, AI, and 
 - [Acceleration Consortium](https://acceleration.utoronto.ca) - University of Toronto-led initiative advancing self-driving labs for materials acceleration and autonomous experimentation.
 - [Emerald Cloud Lab](https://www.emeraldcloudlab.com) - Cloud-based robotic laboratory platform for programmable and remotely executed experiments.
 - [IBM RXN for Chemistry](https://rxn.res.ibm.com) - AI platform for chemistry synthesis planning and autonomous lab workflow integration.
+- [MatterSeek](https://www.yuyaomatterseek.net/) - Yuyao Technology has opened its AI materials design platform to researchers worldwide, together with a closed loop that links performance targets to synthesis routes, simulation checks and laboratory validation.
 - [Strateos](https://www.strateos.com) - Remote robotic lab platform for automated experiment execution and high-throughput biology workflows.
 
 ## Contributing
