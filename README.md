@@ -15,6 +15,7 @@ Projects are grouped by their primary function in the research workflow. Ecosyst
 Benchmarks and evaluation suites for measuring capabilities of autonomous research agents across tasks.
 
 - [AIRS-Bench](https://github.com/facebookresearch/airs-bench) ![](https://img.shields.io/github/stars/facebookresearch/airs-bench.svg?cacheSeconds=172800) - Benchmark by Meta FAIR for quantifying end-to-end AI research abilities of LLM agents.
+- [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) ![](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi.svg?cacheSeconds=172800) - Benchmark of whether LLM research agents can repair 65 faulty trained models by editing weights without gradients, scored on hidden tests.
 - [BixBench](https://github.com/Future-House/BixBench) ![](https://img.shields.io/github/stars/Future-House/BixBench.svg?cacheSeconds=172800) - Benchmark for LLM-based agents on verifiable computational biology and bioinformatics tasks.
 - [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) ![](https://img.shields.io/github/stars/Ayanami0730/deep_research_bench.svg?cacheSeconds=172800) - Comprehensive benchmark and leaderboard for evaluating deep research agents.
 - [MLGym](https://github.com/facebookresearch/MLGym) ![](https://img.shields.io/github/stars/facebookresearch/MLGym.svg?cacheSeconds=172800) - Unified framework and benchmark by Meta FAIR for developing and evaluating AI research agents across ML tasks.
