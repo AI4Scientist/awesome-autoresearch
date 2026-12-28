@@ -223,6 +223,7 @@ Commercial products for document understanding, paper review, and research knowl
 - [Alfred Scholar](https://www.alfredscholar.com) - AI research workspace that searches Semantic Scholar, Crossref, and arXiv, synthesizes uploaded papers with source-grounded citations, and pairs literature libraries with a live-preview LaTeX manuscript editor that verifies BibTeX references before insertion.
 - [IBM Watson Discovery](https://www.ibm.com/cloud/watson-discovery) - Enterprise AI platform for intelligent document understanding and search.
 - [Nujan](https://nujan.app) - Dual-pane scientific paper reader with Socratic AI coaching, mathematical derivation breakdowns, and multi-paper synthesis.
+- [OmniDoc](https://omnidoc.top/) - Layout-preserving AI document translator, structured extractor (`Markdown`/`JSON`), and office suite supporting 22 formats (incl. PDF, LaTeX, DOCX, PPTX, XLSX, EPUB) across 259 languages while keeping tables, formulas, and multi-column layouts intact; free web translation and a free desktop app with local MCP/Zotero tools.
 - [paper2skills](https://paper2skills.com) - AI-powered platform that converts research papers into actionable skills.
 - [PaperReview](https://paperreview.ai) - AI-powered platform for automated paper review and feedback.
 - [SciSpace](https://scispace.com) - AI copilot for research paper reading, writing, and understanding.
