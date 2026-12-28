@@ -203,6 +203,7 @@ Commercial systems focused on autonomous end-to-end scientific research executio
 - [DeepScientist](http://deepscientist.cc) - AI platform for accelerating scientific research and discovery.
 - [Edison Scientific](https://edisonscientific.com) - Autonomous AI scientist platform (Kosmos) for end-to-end research automation.
 - [FutureHouse](https://www.futurehouse.org) - AI platform building autonomous systems to accelerate scientific discovery.
+- [Novix](https://novix.science/) - Hosted research platform that connects literature review, experiment design, and paper reproduction.
 - [OpenResearch](https://openresearch.sh) - AI research platform for autonomous scientific research workflows.
 - [Weco](https://weco.ai) - Autonomous AI research agent for end-to-end AI research, recognized as the top contributor in OpenAI's Parameter Golf competition.
 
