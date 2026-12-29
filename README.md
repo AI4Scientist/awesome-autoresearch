@@ -190,6 +190,7 @@ Educational resources, surveys, and practical guides for learning autonomous res
 - [Awesome-Deep-Research](https://github.com/DavidZWZ/Awesome-Deep-Research) ![](https://img.shields.io/github/stars/DavidZWZ/Awesome-Deep-Research.svg?cacheSeconds=172800) - Curated collection of deep research agents - industry products, open-source implementations, 70+ recent papers, and benchmarks through early 2026.
 - [awesome-llm-agent-papers](https://github.com/js-lee-AI/awesome-llm-agent-papers) ![](https://img.shields.io/github/stars/js-lee-AI/awesome-llm-agent-papers.svg?cacheSeconds=172800) - Paper list behind the survey *LLM Agents: A Survey*, covering planning, memory, tool use, multi-agent systems, evaluation and safety; its Applications section collects AI-scientist and scientific discovery agents.
 - [learn-auto-research](https://github.com/AI4Scientist/learn-auto-research) ![](https://img.shields.io/github/stars/AI4Scientist/learn-auto-research.svg?cacheSeconds=172800) - Educational repository for learning and practicing autonomous research workflows.
+- [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://haizhaoyang.github.io/research/autoresearch-survey.html) - Survey that classifies 56 autonomous research systems and reviews benchmarks and methods for verifying their results.
 
 ## Commercial Platforms
 
