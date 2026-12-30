@@ -217,6 +217,7 @@ Commercial tools for discovering, searching, and synthesizing scientific literat
 - [AiraXiv](https://airaxiv.com) - AI research platform for automated paper discovery and analysis.
 - [Consensus](https://consensus.app) - AI search engine that finds and summarizes scientific research papers.
 - [Elicit](https://elicit.org) - AI research assistant that automates literature review workflows.
+- [HypePaper](https://hypepaper.app/docs/mcp?utm_source=ai4scientist&utm_medium=partner&utm_campaign=partner-ai4scientist) - AI paper search and reported benchmark results, available to AI assistants through MCP, with links back to the source papers.
 - [Vellum](https://vellum.samuelzhu.xyz) - CS and AI literature screening workspace with PRISMA criteria, verbatim evidence excerpts, and 60 free scientometric field guides.
 
 ### Paper Reading, Review & Knowledge Management
