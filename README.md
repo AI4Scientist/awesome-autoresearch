@@ -19,6 +19,7 @@ Benchmarks and evaluation suites for measuring capabilities of autonomous resear
 - [BixBench](https://github.com/Future-House/BixBench) ![](https://img.shields.io/github/stars/Future-House/BixBench.svg?cacheSeconds=172800) - Benchmark for LLM-based agents on verifiable computational biology and bioinformatics tasks.
 - [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) ![](https://img.shields.io/github/stars/Ayanami0730/deep_research_bench.svg?cacheSeconds=172800) - Comprehensive benchmark and leaderboard for evaluating deep research agents.
 - [MLGym](https://github.com/facebookresearch/MLGym) ![](https://img.shields.io/github/stars/facebookresearch/MLGym.svg?cacheSeconds=172800) - Unified framework and benchmark by Meta FAIR for developing and evaluating AI research agents across ML tasks.
+- [Nullcline](https://github.com/taiwancapex/nullcline) ![](https://img.shields.io/github/stars/taiwancapex/nullcline.svg?cacheSeconds=172800) - Open problems with exact verifiers (matrix multiplication schemes, lossless compression, Game of Life spaceships, vehicle routing) where a coding agent's result counts only after an independent judge reruns it; records, method reports and failed attempts are public.
 - [Performance without Slop](https://github.com/WecoAI/performance-without-slop) ![](https://img.shields.io/github/stars/WecoAI/performance-without-slop.svg?cacheSeconds=172800) - Coding agents try to improve on performance patches that open-source projects merged. Each task starts from the code just before the merge and uses the merged patch as a reference.
 - [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) ![](https://img.shields.io/github/stars/WhymustIhaveaname/PerspectiveGap.svg?cacheSeconds=172800) - The first benchmark for multi-agent orchestration prompt writing, with 110 scenarios and 10 loop topologies.
 - [ScholarEval](https://github.com/skai-research/ScholarEval) ![](https://img.shields.io/github/stars/skai-research/ScholarEval.svg?cacheSeconds=172800) - Literature-grounded framework for evaluating research ideas with multi-dimensional quality criteria.
@@ -112,6 +113,7 @@ Integrated workspaces, research operating systems, and agent-native interfaces f
 - [AutoSci](https://github.com/skyllwt/AutoSci) ![](https://img.shields.io/github/stars/skyllwt/AutoSci.svg?cacheSeconds=172800) - Agentic AI research platform that automates the full pipeline from paper ingestion and knowledge management to manuscript drafting.
 - [Dr. Claw](https://github.com/OpenLAIR/dr-claw) ![](https://img.shields.io/github/stars/OpenLAIR/dr-claw.svg?cacheSeconds=172800) - AI research IDE with 100+ skills, structured dashboard (Survey → Ideation → Experiment → Publication), auto-research one-click execution, and multi-agent support.
 - [openclaw-agents](https://github.com/shenhao-stu/openclaw-agents) ![](https://img.shields.io/github/stars/shenhao-stu/openclaw-agents.svg?cacheSeconds=172800) - One-command setup for 9 specialized research agents with Paper Pipeline, Brainstorm, Daily Digest, and Rebuttal workflows built in.
+- [OpenScience](https://github.com/synthetic-sciences/OpenScience) ![](https://img.shields.io/github/stars/synthetic-sciences/OpenScience.svg?cacheSeconds=172800) - Open-source AI research workbench (desktop app and CLI) covering literature review, data analysis, code and experiments, and paper writing with built-in LaTeX; ships 250+ scientific skills and 30+ scientific databases.
 - [Prismer](https://github.com/Prismer-AI/Prismer) ![](https://img.shields.io/github/stars/Prismer-AI/Prismer.svg?cacheSeconds=172800) - End-to-end research platform with PDF reading, Jupyter, LaTeX, code execution, and citation verification.
 - [Research Claw](https://github.com/nanoAgentTeam/research-claw) ![](https://img.shields.io/github/stars/nanoAgentTeam/research-claw.svg?cacheSeconds=172800) - Self-hosted academic assistant by nanoAgentTeam for paper management, literature search, deadline tracking, and LaTeX/Overleaf sync.
 - [ResearchClaw (Noietch)](https://github.com/Noietch/ResearchClaw) ![](https://img.shields.io/github/stars/Noietch/ResearchClaw.svg?cacheSeconds=172800) - OpenClaw-based research assistant by Noietch with structured paper management and annotation workflows.
@@ -136,6 +138,7 @@ Tools that act as the execution layer for experiments, data workflows, and resea
 - [Kapso](https://github.com/Leeroo-AI/kapso) ![](https://img.shields.io/github/stars/Leeroo-AI/kapso.svg?cacheSeconds=172800) - Long-running agents that optimize AI and Data systems, and learn from every experience. \#1 open-source on MLE-Bench; ALE-Bench; RelBench.
 - [MLE-agent](https://github.com/MLSysOps/MLE-agent) ![](https://img.shields.io/github/stars/MLSysOps/MLE-agent.svg?cacheSeconds=172800) - Intelligent companion for ML engineering and research integrating arXiv and Papers with Code for automated planning and debugging.
 - [RD-Agent](https://github.com/microsoft/RD-Agent) ![](https://img.shields.io/github/stars/microsoft/RD-Agent.svg?cacheSeconds=172800) - Microsoft's LLM-agent framework for autonomous R&D, covering data science, quant finance, and research-driven software development.
+- [scdo-autoresearch-pool](https://github.com/SCDO-MEL/scdo-autoresearch-pool) ![](https://img.shields.io/github/stars/SCDO-MEL/scdo-autoresearch-pool.svg?cacheSeconds=172800) - Independent open-source multi-GPU DiLoCo and verifiable autoresearch pool extending [karpathy/autoresearch](https://github.com/karpathy/autoresearch).
 - [Simply](https://github.com/google-deepmind/simply) ![](https://img.shields.io/github/stars/google-deepmind/simply.svg?cacheSeconds=172800) - Minimal JAX research codebase by Google DeepMind designed for agents to read code, propose ideas, run experiments, and iterate.
 - [STEER](https://github.com/xieyulai/steer) ![](https://img.shields.io/github/stars/xieyulai/steer.svg?cacheSeconds=172800) - AI4R experiment framework for auto-research: connect existing projects and let agents edit code and train under a frozen task/scorer contract with ledgers and audit gates.
 
@@ -191,6 +194,7 @@ Educational resources, surveys, and practical guides for learning autonomous res
 - [Awesome-Deep-Research](https://github.com/DavidZWZ/Awesome-Deep-Research) ![](https://img.shields.io/github/stars/DavidZWZ/Awesome-Deep-Research.svg?cacheSeconds=172800) - Curated collection of deep research agents - industry products, open-source implementations, 70+ recent papers, and benchmarks through early 2026.
 - [awesome-llm-agent-papers](https://github.com/js-lee-AI/awesome-llm-agent-papers) ![](https://img.shields.io/github/stars/js-lee-AI/awesome-llm-agent-papers.svg?cacheSeconds=172800) - Paper list behind the survey *LLM Agents: A Survey*, covering planning, memory, tool use, multi-agent systems, evaluation and safety; its Applications section collects AI-scientist and scientific discovery agents.
 - [learn-auto-research](https://github.com/AI4Scientist/learn-auto-research) ![](https://img.shields.io/github/stars/AI4Scientist/learn-auto-research.svg?cacheSeconds=172800) - Educational repository for learning and practicing autonomous research workflows.
+- [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://haizhaoyang.github.io/research/autoresearch-survey.html) - Survey that classifies 56 autonomous research systems and reviews benchmarks and methods for verifying their results.
 
 ## Commercial Platforms
 
@@ -204,6 +208,7 @@ Commercial systems focused on autonomous end-to-end scientific research executio
 - [DeepScientist](http://deepscientist.cc) - AI platform for accelerating scientific research and discovery.
 - [Edison Scientific](https://edisonscientific.com) - Autonomous AI scientist platform (Kosmos) for end-to-end research automation.
 - [FutureHouse](https://www.futurehouse.org) - AI platform building autonomous systems to accelerate scientific discovery.
+- [Novix](https://novix.science/) - Hosted research platform that connects literature review, experiment design, and paper reproduction.
 - [OpenResearch](https://openresearch.sh) - AI research platform for autonomous scientific research workflows.
 - [Weco](https://weco.ai) - Autonomous AI research agent for end-to-end AI research, recognized as the top contributor in OpenAI's Parameter Golf competition.
 
@@ -215,6 +220,7 @@ Commercial tools for discovering, searching, and synthesizing scientific literat
 - [AiraXiv](https://airaxiv.com) - AI research platform for automated paper discovery and analysis.
 - [Consensus](https://consensus.app) - AI search engine that finds and summarizes scientific research papers.
 - [Elicit](https://elicit.org) - AI research assistant that automates literature review workflows.
+- [HypePaper](https://hypepaper.app/docs/mcp?utm_source=ai4scientist&utm_medium=partner&utm_campaign=partner-ai4scientist) - AI paper search and reported benchmark results, available to AI assistants through MCP, with links back to the source papers.
 - [Vellum](https://vellum.samuelzhu.xyz) - CS and AI literature screening workspace with PRISMA criteria, verbatim evidence excerpts, and 60 free scientometric field guides.
 
 ### Paper Reading, Review & Knowledge Management
@@ -224,6 +230,7 @@ Commercial products for document understanding, paper review, and research knowl
 - [Alfred Scholar](https://www.alfredscholar.com) - AI research workspace that searches Semantic Scholar, Crossref, and arXiv, synthesizes uploaded papers with source-grounded citations, and pairs literature libraries with a live-preview LaTeX manuscript editor that verifies BibTeX references before insertion.
 - [IBM Watson Discovery](https://www.ibm.com/cloud/watson-discovery) - Enterprise AI platform for intelligent document understanding and search.
 - [Nujan](https://nujan.app) - Dual-pane scientific paper reader with Socratic AI coaching, mathematical derivation breakdowns, and multi-paper synthesis.
+- [OmniDoc](https://omnidoc.top/) - Layout-preserving AI document translator, structured extractor (`Markdown`/`JSON`), and office suite supporting 22 formats (incl. PDF, LaTeX, DOCX, PPTX, XLSX, EPUB) across 259 languages while keeping tables, formulas, and multi-column layouts intact; free web translation and a free desktop app with local MCP/Zotero tools.
 - [paper2skills](https://paper2skills.com) - AI-powered platform that converts research papers into actionable skills.
 - [PaperReview](https://paperreview.ai) - AI-powered platform for automated paper review and feedback.
 - [SciSpace](https://scispace.com) - AI copilot for research paper reading, writing, and understanding.
